@@ -988,7 +988,7 @@ async function loadPlanet(gl: WebGLRenderingContext, scene: Scene) {
         normal: "./resources/satellite/Antenna_Normal.jpg",
         orm: "./resources/satellite/Antenna_ORM.png",
       },
-      "Satélite_Cylinder.004": {
+      "Satelite_Cylinder.004": {
         albedo: "./resources/satellite/Satelite_BaseColor.jpg",
         normal: "./resources/satellite/Satelite_Normal.jpg",
         orm: "./resources/satellite/Satelite_orm.png",
@@ -1041,7 +1041,7 @@ async function loadPlanet(gl: WebGLRenderingContext, scene: Scene) {
 
   if (defaultCamera instanceof FreeCamera) {
     defaultCamera.addFocusTarget(boatMesh);
-    defaultCamera.addFocusTarget(satelite["Satélite_Cylinder.004"]);
+    defaultCamera.addFocusTarget(satelite["Satelite_Cylinder.004"]);
     defaultCamera.addFocusTarget(flagMesh);
     defaultCamera.addFocusTarget(wavingFlagMesh);
   }

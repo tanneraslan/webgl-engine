@@ -47,8 +47,6 @@ export class SphereOcean extends PostProcessingPass {
   }
 
   public updateParameters(params: OceanParameters) {
-    console.log(params);
-
     this.setUniform("u_Radius", params.radius * params.scale);
     this.setUniform("u_Center", params.center.elements);
     this.setUniform(
@@ -88,8 +86,6 @@ export class SphereOcean extends PostProcessingPass {
       }
       this.setUniform(`${name}_Atmosphere`, value);
     }
-
-    console.log(this.uniforms);
 
     this.setUniform("u_Bumpmap", this.bumpmap);
   }

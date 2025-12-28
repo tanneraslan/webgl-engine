@@ -11,7 +11,7 @@
 #          Triangles : 0    7868
 
 # Total triangles after triangulations : 7868
-                                                                                     
+
 # Please note that any comments regarding the number of triangles and faces below,
 # originating from the original file, will be incorrect for this triangulated file.
 # Please update or remove old metrics information.
@@ -458,7 +458,7 @@ f 2/4/61 6/3/61 80/126/61
 f 2/4/61 80/126/61 75/128/61
 f 18/136/62 19/123/62 68/103/62
 f 18/136/62 68/103/62 66/102/62
-o Satélite_Cylinder.004
+o Satelite_Cylinder.004
 v -2.067331 0.000000 -0.521668
 v -0.982515 -0.044525 -0.995615
 v -2.067331 -0.101772 -0.511644
