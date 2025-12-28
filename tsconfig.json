@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "es6",
+    "module": "esnext",
+    "moduleResolution": "node",
+    "lib": ["dom","es2021"],
+    "allowJs": true,
+    "checkJs": false,
+    "outDir": "dist",
+    "strict": true,
+    "esModuleInterop": true,
+    "noEmit": false,
+    "sourceMap": true
+  },
+  "include": [
+    "src/**/*"
+  ],
+  "exclude": [
+    "dist",
+    "lib/**/*",
+    "node_modules"
+  ]
+}
